@@ -1,5 +1,5 @@
 {
-  "versao": "3.14",
+  "versao": "3.15",
   "lancada": "02/12/2026",
-  "novidades": "O programa passa a avisar quando sai versao nova, e o codigo agora fica guardado no GitHub."
+  "novidades": "Item apagado nao volta mais nas outras etapas, processo salvo em destaque no alto da tela, leitura da marca nos orcamentos e cores por tela."
 }
