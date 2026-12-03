@@ -1,5 +1,5 @@
 {
-  "versao": "3.16",
+  "versao": "3.17",
   "lancada": "03/12/2026",
-  "novidades": "Botao Desfazer (Ctrl+Z), recomecar do zero sem soltar o edital e, ao voltar pela analise, o programa pergunta se quer recomecar ou continuar."
+  "novidades": "Conferencia com o banco de precos numa janela maior, com a marca em cada opcao, busca manual por linha e botao para tirar os itens sem custo."
 }
