@@ -1,5 +1,5 @@
 {
-  "versao": "3.15",
-  "lancada": "02/12/2026",
-  "novidades": "Item apagado nao volta mais nas outras etapas, processo salvo em destaque no alto da tela, leitura da marca nos orcamentos e cores por tela."
+  "versao": "3.16",
+  "lancada": "03/12/2026",
+  "novidades": "Botao Desfazer (Ctrl+Z), recomecar do zero sem soltar o edital e, ao voltar pela analise, o programa pergunta se quer recomecar ou continuar."
 }
